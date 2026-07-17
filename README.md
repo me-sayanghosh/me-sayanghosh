@@ -9,12 +9,11 @@ This profile contains web projects, algorithm practice, and ML experiments I act
  
 ---
  
-## Stack
- 
-React · JavaScript · HTML · CSS · Tailwind CSS  
-Node.js · Express.js · MongoDB  
-Python · NumPy · Pandas · Matplotlib · Keras  
-C++ · Git · VS Code
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,python,c,cpp,react,tailwind,sass,vite,postgres,prisma,mongodb,redis,supabase,firebase,docker,aws,linux,bash,git,github,postman&theme=dark" />
+</p>
  
 ---
  
