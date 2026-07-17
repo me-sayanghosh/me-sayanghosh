@@ -24,12 +24,13 @@ This profile contains web projects, algorithm practice, and ML experiments I act
 
 ---
 
-## Connect
+## Let's Connect
 
 <p align="left">
-  <a href="https://twitter.com/YOUR_HANDLE" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" width="40" /></a>
-  <a href="https://linkedin.com/in/YOUR_HANDLE" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" /></a>
-  <a href="https://instagram.com/YOUR_HANDLE" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="40" /></a>
+  <a href="https://x.com/SayanDev01" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" width="40" /></a>
+  <a href="https://www.linkedin.com/in/sayan-ghosh-b7aaa5293/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" /></a>
+  <a href="https://www.instagram.com/sayann.exe/" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="40" /></a>
 </p>
 
-![GitHub Contribution Grid](https://ghchart.rshah.org/39d353/YOUR_GITHUB_USERNAME)
+---
+
